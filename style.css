@@ -1,0 +1,222 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    font-family: "Roboto Condensed", sans-serif;
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+
+:root{
+    --lead: #212121;
+    --gold-finger: #FFFDF7;
+    --eye-ball: #FFFDF7;
+    --hint-yellow: #FCF1CC;
+    --pure-white: #FFF;
+}
+
+body{
+    background-color: #FFFDF7;
+}
+
+a{
+    text-decoration: none;
+    color: var(--lead);
+}
+
+.flex{
+    text-align: center;
+    display: flex;
+}
+
+li{
+    list-style: none;
+}
+
+.between{
+    justify-content: space-between;
+}
+
+.gap{
+    gap: 50px;
+}
+
+.wrapper{
+    margin: auto;
+    max-width: 1800px;
+    padding: 1.5rem;
+}
+
+.navbar{
+    min-height: 10vh;
+    align-items: center;
+}
+
+.logo{
+    font-size: 4rem;
+    color: #F2BD12;
+    font-weight: bold;
+}
+
+.btn{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 30px;
+    padding: 6px 24px;
+    background-color: #F2BD12;
+    border-radius: 0.5rem;
+    font-size: 14px;
+    color: #FFF;
+    box-shadow: rgba(0, 0, 0, 0.08) 0 2px 1px;
+    transition: .18s ease-in-out;
+    text-align: center;
+}
+
+.btn:hover{
+    background-color: var(--lead);
+}
+
+
+.gap-3{
+    gap: 25px;
+    font-size: large;
+}
+
+.cart-icon .cart-value{
+    position: relative;
+    top: 6px;
+    right: 12px;
+    background-color: #F2BD12;
+    padding-left: 5px;
+    padding-right: 5px;
+    font-size: .95rem;
+    border-radius: 100%;
+}
+
+.bars{
+    font-size: large;
+}
+
+/* media queries */
+
+@media screen and  (max-width: 780px){
+    .navlist, .desktop-action .btn{
+        display: none;
+    }
+    @media screen and (min-width: 820px) {
+        .desktop-action .bars{
+            display: none;
+        }
+    }
+
+}
+
+.main{
+    min-height: calc(100vh - 14vh);
+}
+
+
+img{
+    max-width: 100%;
+    height: auto;
+    margin: auto;
+    display: block;
+}
+
+.btn > a{
+    color:#FFF
+}
+
+
+.content, .image-container{
+    flex: 1;
+}
+
+h1{
+    font-size: 5.6vw;
+    color: var(--lead);
+}
+
+h1 span{
+    color: #F2BD12;
+}
+
+p{
+    color: grey;
+    line-height: 1.8rem;
+    font-size: 1.25rem;
+    font-weight: 400;
+}
+
+.para{
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.social-icons{
+    background-color: #FCF1CC;
+    margin: 40px auto 0;
+    border-radius: 1rem;
+    font-size: 1.2rem;
+    box-shadow: rgba(0, 0, 0, 0.1) 0 2px 1px;
+    transition: .3s ease-in-out;
+    line-height: 3rem;
+    aspect-ratio: 1;
+    width: 4rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem ;
+}   
+
+.social-icons:hover{
+    background-color: var(--lead);
+    color: var(--pure-white);
+}
+
+.button{
+    font-size: x-large;
+    margin-top: 20px;
+    height: 3rem;
+}
+
+.space{
+    margin-top: 10rem;
+    margin-right: 2rem;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
