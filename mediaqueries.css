@@ -1,0 +1,36 @@
+/* media queries */
+
+/* Desktop-first base: show nav list, hide hamburger */
+#navlist{
+	display: none;
+}
+.bars{
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+}
+
+/* Small screens (phones): hide nav list and show hamburger */
+/* @media (max-width: 768px) {
+	.navlist{
+		display: none;
+	}
+	.bars{
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+	}
+
+} */
+
+/* Larger screens: ensure nav list is visible and hamburger hidden */
+@media (min-width: 769px) {
+	#navlist{
+		display: flex;
+	}
+	.bars{
+		display: none;
+	}
+}
+
+

@@ -45,6 +45,7 @@ li{
     margin: auto;
     max-width: 1800px;
     padding: 1.5rem;
+    flex-wrap: wrap;
 }
 
 .navbar{
@@ -98,19 +99,6 @@ li{
     font-size: large;
 }
 
-/* media queries */
-
-@media screen and  (max-width: 780px){
-    .navlist, .desktop-action .btn{
-        display: none;
-    }
-    @media screen and (min-width: 820px) {
-        .desktop-action .bars{
-            display: none;
-        }
-    }
-
-}
 
 .main{
     min-height: calc(100vh - 14vh);
@@ -122,7 +110,7 @@ img{
     height: auto;
     margin: auto;
     display: block;
-}
+} 
 
 .btn > a{
     color:#FFF
@@ -131,6 +119,8 @@ img{
 
 .content, .image-container{
     flex: 1;
+    flex-basis: 300px;
+    margin-top: 8rem;
 }
 
 h1{
@@ -181,10 +171,6 @@ p{
     height: 3rem;
 }
 
-.space{
-    margin-top: 10rem;
-    margin-right: 2rem;
-}
 
 
 
