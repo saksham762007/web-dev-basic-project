@@ -1,8 +1,5 @@
-/* media queries */
-
-/* Desktop-first base: show nav list, hide hamburger */
 #navlist{
-	display: none;
+	display: flex;
 }
 .bars{
 		display: inline-flex;
@@ -10,26 +7,21 @@
 		justify-content: center;
 }
 
-/* Small screens (phones): hide nav list and show hamburger */
-/* @media (max-width: 768px) {
-	.navlist{
-		display: none;
-	}
-	.bars{
-		display: inline-flex;
-		align-items: center;
-		justify-content: center;
-	}
-
-} */
-
-/* Larger screens: ensure nav list is visible and hamburger hidden */
-@media (min-width: 769px) {
+@media (max-width: 769px) {
 	#navlist{
-		display: flex;
+		display: none;
 	}
 	.bars{
 		display: none;
+	}
+	h1{
+		font-size: 15vw
+	}
+	.cards{
+		width: auto;
+	}
+	.cards-1{
+		font-size: xx-large;
 	}
 }
 
